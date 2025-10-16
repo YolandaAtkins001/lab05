@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05.GUI", "lab05.GUI\lab05.GUI.csproj", "{4734EFA5-B4BE-44C4-99BD-9DA9EE2F550F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05_BUS", "lab05_BUS\lab05_BUS.csproj", "{259977EE-D8D0-409B-88C9-4287A516B980}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05_DAL", "lab05_DAL\lab05_DAL.csproj", "{2EF978FC-D83B-4ADF-99FD-AF568EEFEAB4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4734EFA5-B4BE-44C4-99BD-9DA9EE2F550F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4734EFA5-B4BE-44C4-99BD-9DA9EE2F550F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4734EFA5-B4BE-44C4-99BD-9DA9EE2F550F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4734EFA5-B4BE-44C4-99BD-9DA9EE2F550F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{259977EE-D8D0-409B-88C9-4287A516B980}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{259977EE-D8D0-409B-88C9-4287A516B980}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{259977EE-D8D0-409B-88C9-4287A516B980}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{259977EE-D8D0-409B-88C9-4287A516B980}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EF978FC-D83B-4ADF-99FD-AF568EEFEAB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EF978FC-D83B-4ADF-99FD-AF568EEFEAB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EF978FC-D83B-4ADF-99FD-AF568EEFEAB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EF978FC-D83B-4ADF-99FD-AF568EEFEAB4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9ADF6143-A65A-482F-9538-FC7E3B1B61D6}
+	EndGlobalSection
+EndGlobal
